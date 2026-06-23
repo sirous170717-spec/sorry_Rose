@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>ببخشید </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="bg-glow"></div>
+
+<div class="container">
+
+  <div class="ring-wrapper">
+
+    <svg class="ring ring1" viewBox="0 0 800 800">
+      <defs>
+        <path id="circle1"
+          d="M400,400 m-320,0
+          a320,320 0 1,1 640,0
+          a320,320 0 1,1 -640,0" />
+      </defs>
+
+      <text>
+        <textPath id="textCircle1" href="#circle1"></textPath>
+      </text>
+    </svg>
+
+    <svg class="ring ring2" viewBox="0 0 800 800">
+      <defs>
+        <path id="circle2"
+          d="M400,400 m-270,0
+          a270,270 0 1,1 540,0
+          a270,270 0 1,1 -540,0" />
+      </defs>
+
+      <text>
+        <textPath id="textCircle2" href="#circle2"></textPath>
+      </text>
+    </svg>
+
+    <div class="photo">
+      <img
+        src="https://uploadkon.ir/uploads/ccce23_26IMG-20260620-174736-659.jpg"
+        alt="">
+    </div>
+
+  </div>
+
+  <div class="quote">
+
+    <div class="quote-mark">❝</div>
+
+    <p>
+      من دنبال برنده شدن توی بحث نیستم؛
+      فقط دلم می‌خواد دوباره کنار هم آروم باشیم.
+      اگه بشه، بیا از اول شروع کنیم.
+    </p>
+
+    <div class="heart-line">
+      ❤
+    </div>
+
+  </div>
+
+  <div class="player">
+
+    <audio id="audio"></audio>
+
+    <div class="timeline">
+
+      <span id="currentTime">00:00</span>
+
+      <div class="progress-container">
+        <div id="progress"></div>
+      </div>
+
+      <span id="duration">00:00</span>
+
+    </div>
+
+    <div class="equalizer">
+
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+    <div class="controls">
+
+      <button id="prev">
+        ⏮
+      </button>
+
+      <button id="play">
+        ▶
+      </button>
+
+      <button id="next">
+        ⏭
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
